@@ -1,0 +1,6 @@
+{
+  "name": "Change Agent Portfolio",
+  "description": "Interactive Portfolio for Ahmed Abdrabou El-Sayed, Change Agent Competition",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
